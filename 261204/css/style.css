@@ -1,0 +1,515 @@
+
+:root {
+    --main: #8b5a2b;
+    --accent: #f2b544;
+    --background: #fff8ef;
+    --white: #ffffff;
+    --black: #29231e;
+    --grey: #777777;
+    --light: #f5e8d8;
+}
+
+html {
+    scroll-padding-top: 90px;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Sans JP", sans-serif;
+    background: var(--background);
+    color: var(--black);
+    line-height: 1.8;
+}
+
+.header {
+    background: var(--main);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header__logo {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav__link {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav__link--current {
+    border-bottom: 2px solid var(--accent);
+}
+
+.nav__button {
+    background: var(--accent);
+    color: var(--black);
+    padding: 10px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 8%;
+}
+
+.hero__content {
+    flex: 1;
+}
+
+.hero__subtitle {
+    color: var(--main);
+    font-weight: bold;
+}
+
+.hero__title {
+    font-size: 42px;
+    color: var(--main);
+    line-height: 1.4;
+}
+
+.hero__text {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero__button {
+    display: inline-block;
+    background: var(--main);
+    color: var(--white);
+    padding: 13px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero__visual {
+    flex: 1;
+    min-height: 300px;
+    background: var(--light);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero__visual-text {
+    color: var(--main);
+    font-size: 25px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+.bread,
+.voices,
+.news,
+.faq,
+.contact,
+.about-intro,
+.price,
+.staff,
+.access {
+    padding: 65px 8%;
+}
+
+.bread__title,
+.voices__title,
+.news__title,
+.faq__title,
+.contact__title,
+.about-intro__title,
+.price__title,
+.staff__title,
+.access__title {
+    text-align: center;
+    color: var(--main);
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.bread__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.bread__card {
+    flex: 1 1 230px;
+    position: relative;
+    background: var(--white);
+    padding: 30px;
+    border: 2px solid var(--light);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.bread__card--popular {
+    border: 3px solid var(--accent);
+}
+
+.bread__badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--accent);
+    color: var(--black);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.bread__name {
+    color: var(--main);
+    font-size: 21px;
+    margin-top: 25px;
+}
+
+.bread__description {
+    color: var(--grey);
+}
+
+.bread__price {
+    color: var(--main);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.voices {
+    background: var(--light);
+}
+
+.voices__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.voices__card {
+    flex: 1 1 220px;
+    background: var(--white);
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 130px;
+}
+
+.voices__text {
+    font-size: 15px;
+}
+
+.voices__author {
+    text-align: right;
+    color: var(--main);
+    font-weight: bold;
+}
+
+.news__list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.news__item {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    border-bottom: 1px solid var(--light);
+    padding: 15px 0;
+}
+
+.news__date {
+    color: var(--main);
+    font-weight: bold;
+    min-width: 110px;
+}
+
+.news__text {
+    margin: 0;
+}
+
+.faq {
+    background: var(--light);
+}
+
+.faq__list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq__item {
+    background: var(--white);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.faq__question {
+    color: var(--main);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq__answer {
+    margin-bottom: 0;
+}
+
+.contact__form {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact__field {
+    margin-bottom: 22px;
+}
+
+.contact__label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.contact__input,
+.contact__select,
+.contact__textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--light);
+    border-radius: 8px;
+    background: var(--white);
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.contact__textarea {
+    min-height: 130px;
+}
+
+.contact__button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 13px 45px;
+    background: var(--main);
+    color: var(--white);
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer {
+    background: var(--main);
+    color: var(--white);
+    padding: 50px 8% 20px;
+}
+
+.footer__content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer__logo {
+    font-size: 25px;
+}
+
+.footer__heading {
+    color: var(--accent);
+}
+
+.footer__link {
+    display: block;
+    color: var(--white);
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.footer__copyright {
+    text-align: center;
+    border-top: 1px solid var(--white);
+    padding-top: 20px;
+    margin-top: 35px;
+}
+
+
+/* About Page */
+
+.about-hero {
+    background: var(--light);
+    padding: 65px 8%;
+    border-left: 8px solid var(--main);
+}
+
+.about-hero__title {
+    color: var(--main);
+    font-size: 38px;
+}
+
+.about-hero__text {
+    max-width: 700px;
+}
+
+.about-intro__text {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.price__table-wrap,
+.access__table-wrap {
+    max-width: 800px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+.price__table,
+.access__table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+}
+
+.price__table th,
+.price__table td,
+.access__table th,
+.access__table td {
+    padding: 18px;
+    border-bottom: 1px solid var(--light);
+}
+
+.price__table th,
+.access__table th {
+    background: var(--main);
+    color: var(--white);
+    text-align: left;
+}
+
+.price__table td:last-child {
+    text-align: right;
+    font-weight: bold;
+    color: var(--main);
+}
+
+.staff {
+    background: var(--light);
+}
+
+.staff__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+}
+
+.staff__card {
+    background: var(--white);
+    flex: 1 1 250px;
+    max-width: 350px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.staff__circle {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 50%;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.staff__initial {
+    color: var(--main);
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.staff__name {
+    color: var(--main);
+}
+
+.staff__role {
+    font-weight: bold;
+}
+
+.access__table th {
+    width: 25%;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 45px 6%;
+    }
+
+    .hero__title {
+        font-size: 30px;
+    }
+
+    .hero__visual {
+        width: 100%;
+        min-height: 220px;
+    }
+
+    .bread,
+    .voices,
+    .news,
+    .faq,
+    .contact,
+    .about-intro,
+    .price,
+    .staff,
+    .access {
+        padding: 45px 6%;
+    }
+
+    .news__item {
+        gap: 5px;
+    }
+
+    .footer__content {
+        flex-direction: column;
+    }
+}
